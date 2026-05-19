@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+/* Element Plus 主题覆盖 */
+:root {
+  --el-color-primary: #3b82f6;
+  --el-color-primary-light-3: #6ba3f8;
+  --el-color-primary-light-5: #9dc2fa;
+  --el-color-primary-light-7: #c5dffc;
+  --el-color-primary-light-8: #d9ecfe;
+  --el-color-primary-light-9: #ecf5ff;
+  --el-color-primary-dark-2: #2563eb;
+}
+
+/* 全局滚动条 */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c1c9d2;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8b2bd;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
